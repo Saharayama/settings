@@ -199,7 +199,7 @@
                 "source": "Microsoft.WSL"
             },
             {
-                "commandline": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+                "commandline": "pwsh.exe",
                 "guid": "{}",
                 "hidden": false,
                 "icon": "ms-appx:///ProfileIcons/pwsh.png",
