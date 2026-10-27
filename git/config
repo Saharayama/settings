@@ -1,7 +1,6 @@
 [core]
 	whitespace = cr-at-eol
 	quotepath = false
-	attributesfile = ~/.gitattributes
 [init]
 	defaultBranch = main
 [diff]
@@ -22,5 +21,3 @@
 	diff = less -x1,5,9,13,17
 	show = less -x1,5,9,13,17
 	log = less -x1,5,9,13,17
-[interactive]
-	diffFilter = "sed -u 's/\\t/    /g'"
