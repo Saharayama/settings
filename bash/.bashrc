@@ -84,7 +84,7 @@ gr-() {
     echo "$output"
   fi
 }
-HISTIGNORE=cd:'exp .':la:las:rs:wu:g-:gb:gl:glr:grl:gs:gf:wttr:gst:gr:gr-:pve:gd:cpc:gds:gdn:gdsn:cc:cco:gdt:gi:gsn:gba:gla:priv:su:glf:glaf:gstl:gsw:'op .':gwl:gwr:gwp:gbd
+HISTIGNORE=cd:'exp .':la:las:rs:wu:g-:gb:gl:glr:grl:gs:gf:wttr:gst:gr:gr-:pve:gd:cpc:gds:gdn:gdsn:cc:cco:gdt:gi:gsn:gba:gla:priv:su:glf:glaf:gstl:gsw:'op .':gwl:gwr:gwp:gbd:gbr
 PROMPT_COMMAND="history -a"
 mkcd() {
   if [[ ! -d "$1" ]]; then
@@ -506,3 +506,4 @@ gbd() (
   git branch -D -- "$branch"
 )
 alias 1='head -n1'
+alias gbr='gb --remote'
