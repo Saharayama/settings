@@ -7,7 +7,7 @@ line_start=$((LINE_NUMBER - line_count + 1))
 unix_path=$(cygpath -u "$FILE")
 line_range="${line_start},${LINE_NUMBER}"
 
-sed -i -b -E "
+LC_ALL=C sed -i -b -E "
   ${line_range} s_//![[:blank:]]*([^[:blank:]!\r])_//! \1_g
   ${line_range} s_///([^[:blank:]/\r])_/// \1_g
   ${line_range} s_/\*\*([^[:blank:]*<\r])_/** \1_g
