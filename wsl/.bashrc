@@ -397,7 +397,7 @@ _select_git_branch() {
   current="$(git branch --show-current)" || return 1
   mapfile -t branches < <(
     git for-each-ref --format='%(refname:lstrip=2)' refs/heads |
-    grep -F -- "$query"
+    grep -Fi -- "$query"
   )
   local count=${#branches[@]}
   if ((count == 0)); then
