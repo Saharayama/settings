@@ -1262,5 +1262,10 @@
 		"key": "ctrl+shift+f5",
 		"command": "workbench.action.tasks.runTask",
 		"when": "!inDebugMode"
+	},
+	{
+		"key": "ctrl+q",
+		"command": "workbench.action.focusOtherSideEditor",
+		"when": "editorTextFocus && (sideBySideEditorActive || textCompareEditorActive)"
 	}
 ]
