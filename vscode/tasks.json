@@ -1,29 +1,21 @@
 {
     "version": "2.0.0",
+    "problemMatcher": [],
+    "presentation": {
+        "echo": false,
+        "reveal": "silent",
+        "showReuseMessage": false,
+        "clear": true,
+        "close": true
+    },
     "tasks": [
         {
-            "type": "process",
             "label": "Git Blame",
+            "type": "process",
             "command": "C:\\Program Files\\Git\\bin\\bash.exe",
             "args": [
-                "${env:APPDATA}\\Code\\User\\vscode-tasks-git-blame.sh"
+                "${userHome}/.config/vscode/tasks/git-blame.sh"
             ],
-            "problemMatcher": [],
-            "group": {
-                "kind": "none"
-            },
-            "presentation": {
-                "echo": false,
-                "reveal": "silent",
-                "focus": true,
-                "panel": "shared",
-                "showReuseMessage": false,
-                "clear": true,
-                "close": true
-            },
-            "runOptions": {
-                "instanceLimit": 8
-            },
             "options": {
                 "env": {
                     "FILE": "${file}",
@@ -31,31 +23,21 @@
                     "SELECTED_TEXT": "${selectedText}",
                     "BASE_COMMIT": ""
                 }
-            }
-        },
-        {
-            "type": "process",
-            "label": "Git Blame (コミット指定)",
-            "command": "C:\\Program Files\\Git\\bin\\bash.exe",
-            "args": [
-                "${env:APPDATA}\\Code\\User\\vscode-tasks-git-blame.sh"
-            ],
-            "problemMatcher": [],
-            "group": {
-                "kind": "none"
             },
             "presentation": {
-                "echo": false,
-                "reveal": "silent",
-                "focus": true,
-                "panel": "shared",
-                "showReuseMessage": false,
-                "clear": true,
-                "close": true
+                "focus": true
             },
             "runOptions": {
                 "instanceLimit": 8
-            },
+            }
+        },
+        {
+            "label": "Git Blame (コミット指定)",
+            "type": "process",
+            "command": "C:\\Program Files\\Git\\bin\\bash.exe",
+            "args": [
+                "${userHome}/.config/vscode/tasks/git-blame.sh"
+            ],
             "options": {
                 "env": {
                     "FILE": "${file}",
@@ -63,28 +45,21 @@
                     "SELECTED_TEXT": "${selectedText}",
                     "BASE_COMMIT": "${input:baseCommit}"
                 }
+            },
+            "presentation": {
+                "focus": true
+            },
+            "runOptions": {
+                "instanceLimit": 8
             }
         },
         {
-            "type": "process",
             "label": "フォーマットCコメント",
+            "type": "process",
             "command": "C:\\Program Files\\Git\\bin\\bash.exe",
             "args": [
-                "${env:APPDATA}\\Code\\User\\vscode-tasks-format-c-comment.sh"
+                "${userHome}/.config/vscode/tasks/format-c-comment.sh"
             ],
-            "problemMatcher": [],
-            "group": {
-                "kind": "none"
-            },
-            "presentation": {
-                "echo": false,
-                "reveal": "silent",
-                "focus": false,
-                "panel": "shared",
-                "showReuseMessage": false,
-                "clear": true,
-                "close": true
-            },
             "options": {
                 "env": {
                     "FILE": "${file}",
