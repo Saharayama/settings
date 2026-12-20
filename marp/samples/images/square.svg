@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <title>square · 600 × 600 (1:1)</title>
+  <rect width="600" height="600" fill="#ffebcd"/>
+  <g fill="none" stroke="#934310">
+    <path d="M0 0L600 600M600 0L0 600" opacity=".28" stroke-width="2"/>
+    <rect x="1" y="1" width="598" height="598" stroke-width="2" opacity=".55"/>
+    <rect x="24" y="24" width="552" height="552" stroke-dasharray="6 8" opacity=".45"/>
+    <path d="M24 70V24H70 M530 24h46v46 M24 530v46h46 M530 576h46v-46" stroke-width="6"/>
+  </g>
+  <g transform="translate(300 300)" text-anchor="middle" font-family="sans-serif" fill="#934310">
+    <rect x="-244" y="-73.2" width="488" height="146.4" rx="12" fill="#ffebcd"/>
+    <text y="0" font-size="61" font-weight="bold">600 × 600</text>
+    <text y="48.8" font-size="38">1:1</text>
+  </g>
+</svg>

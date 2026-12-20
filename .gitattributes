@@ -2,3 +2,4 @@
 * text=auto
 wsl/* eol=lf
 c/wsl/* eol=lf
+*.svg text eol=lf

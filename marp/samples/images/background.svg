@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>background · 1280 × 720 (16:9)</title>
+  <rect width="1280" height="720" fill="#142842"/>
+  <g fill="none" stroke="#9bd7f5">
+    <path d="M0 0L1280 720M1280 0L0 720" opacity=".28" stroke-width="2"/>
+    <rect x="1" y="1" width="1278" height="718" stroke-width="2" opacity=".55"/>
+    <rect x="24" y="24" width="1232" height="672" stroke-dasharray="6 8" opacity=".45"/>
+    <path d="M24 70V24H70 M1210 24h46v46 M24 650v46h46 M1210 696h46v-46" stroke-width="6"/>
+    <circle cx="965" cy="510" r="265" stroke-width="55" opacity=".15"/>
+  </g>
+  <g transform="translate(965 510)" text-anchor="middle" font-family="sans-serif" fill="#9bd7f5">
+    <rect x="-232" y="-69.6" width="464" height="139.2" rx="12" fill="#142842"/>
+    <text y="0" font-size="58" font-weight="bold">1280 × 720</text>
+    <text y="46.4" font-size="37">16:9</text>
+  </g>
+</svg>

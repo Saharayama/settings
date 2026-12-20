@@ -1,0 +1,487 @@
+/* @theme user */
+
+@import 'default';
+
+/* @size a4 210mm 297mm */
+/* @auto-scaling false */
+
+/* =========================================
+  ベースレイアウト
+========================================= */
+section {
+  background-image: none;
+  font-family: 'Noto Sans JP', sans-serif;
+  padding: 50px 40px 0 40px;
+  font-size: 28px;
+  color: #000000;
+  align-content: start;
+
+  /* ページ番号 */
+  &::after {
+    content: attr(data-marpit-pagination) '/' attr(data-marpit-pagination-total);
+    color: #000000;
+    font-size: 1em;
+  }
+}
+
+/* 情報量の多いスライド */
+section.compact:where(:not(.a4)) {
+  font-size: 24px;
+
+  & h1 {
+    font-size: 40px;
+  }
+
+  & table {
+    font-size: 22px;
+    margin-block: 12px;
+  }
+
+  & th,
+  & td {
+    padding: 9px 10px;
+  }
+
+  &>p {
+    margin: 0 0 9px;
+  }
+
+  & small {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+  A4サイズ専用の上書きスタイル
+========================================= */
+section.a4 {
+  font-size: 15px;
+
+  /* ページネーションの中央寄せ */
+  &::after {
+    content: attr(data-marpit-pagination) ' / ' attr(data-marpit-pagination-total);
+    right: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* テキストの改行ルール変更 */
+  & p,
+  & li {
+    overflow-wrap: anywhere;
+    line-break: strict;
+    text-align: justify;
+    text-justify: inter-character;
+    word-break: normal;
+  }
+
+  /* コードブロックの調整 */
+  & li pre {
+    text-align: left;
+    margin-left: 0;
+    margin-right: auto;
+  }
+
+  /* ノートブロックの余白調整 */
+  & .note:is(.info, .warn, .alert, .check) {
+    padding-left: 40px;
+  }
+
+  /* 見出しの余白調整 */
+  & h1 {
+    margin-top: 30px;
+    margin-bottom: 4px;
+  }
+
+  &:has(.title-text) h1:first-of-type {
+    margin-top: 0;
+  }
+
+  & h2,
+  & h3,
+  & h4,
+  & h5,
+  & h6 {
+    margin-bottom: 4px;
+  }
+
+  & table {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+  タイポグラフィ・基本要素
+========================================= */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: black;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li {
+  word-break: auto-phrase;
+}
+
+section ol {
+  list-style-type: decimal !important;
+}
+
+:is(h1, h2, h3, h4, h5, h6)+ :is(ul, ol)>li:first-child>p:first-child {
+  margin-top: 0;
+}
+
+/* =========================================
+  コードブロック
+========================================= */
+code {
+  font-family: 'Ricty ShinDiminished', 'Consolas', monospace;
+  tab-size: 4;
+}
+
+/* インラインコード */
+:not(pre):not(.hljs)>code {
+  padding: 0.05em 0.2em 0.15em 0.2em;
+  margin: 0;
+  font-size: inherit;
+  white-space: break-spaces;
+  background-color: #e0e0e0;
+  border-radius: 6px;
+  color: #000000;
+}
+
+/* 複数行コードブロック */
+pre {
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 15px 20px;
+  border: none;
+  position: relative;
+  overflow: auto;
+  font-size: 0.85em;
+}
+
+/* Syntax Highlighting Colors */
+.hljs {
+  color: #d4d4d4;
+}
+
+.hljs-comment {
+  color: #6a9955;
+}
+
+.hljs-keyword {
+  color: #c586c0;
+}
+
+.hljs-type {
+  color: #569cd6;
+}
+
+.hljs-built_in {
+  color: #dcdcaa;
+}
+
+.hljs-title.function_ {
+  color: #dcdcaa;
+}
+
+.hljs-string {
+  color: #ce9178;
+}
+
+.hljs-number {
+  color: #b5cea8;
+}
+
+.hljs-variable,
+.hljs-attr,
+.hljs-property {
+  color: #9cdcfe;
+}
+
+.hljs-literal,
+.hljs-symbol,
+.hljs-constant {
+  color: #4fc1ff;
+}
+
+.hljs-meta {
+  color: #c586c0;
+}
+
+.hljs-quote,
+.hljs-regexp {
+  color: #ce9178;
+}
+
+.hljs-selector-tag {
+  color: #569cd6;
+}
+
+.hljs-link {
+  color: #3794ff;
+}
+
+/* キーボードタグ */
+kbd {
+  border: solid 1px #b4b4b4;
+  display: inline-block;
+  margin: 0 0.2em;
+  padding: 0.4em 0.6em;
+  background-color: #f6f8fa;
+  border-bottom: 4px solid #b4b4b4;
+  border-radius: 5px;
+  vertical-align: middle;
+  font-size: 0.8em;
+  line-height: 0.6;
+  box-shadow: 0 2px 3px #111111;
+  font-family: 'Ricty ShinDiminished', 'Consolas', monospace;
+  font-weight: bold;
+}
+
+/* =========================================
+  テーブル・画像
+========================================= */
+table {
+  display: table;
+  width: auto;
+  margin-inline: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #000;
+  border-radius: 10px;
+  overflow: hidden;
+
+  & th,
+  & td {
+    background-color: #fff;
+    border: 0;
+  }
+
+  /* 外枠は表に、内側は各境界の片側だけに描く */
+  & tr>*+* {
+    border-left: 1px solid #000;
+  }
+
+  & tr+tr>*,
+  & thead+tbody>tr:first-child>* {
+    border-top: 1px solid #000;
+  }
+}
+
+img:not(.emoji) {
+  display: block;
+  margin-inline: auto;
+  border-radius: 10px;
+}
+
+/* 画像のキャプション等 */
+img~span {
+  display: block;
+  margin: -1.5em auto 0;
+  max-inline-size: max-content;
+  margin-inline: auto;
+}
+
+/* =========================================
+  カスタムブロック
+========================================= */
+section .note {
+  position: relative;
+  padding: 12px 14px;
+  border-left: 8px solid #999;
+  border-radius: 10px;
+  margin: 14px 0;
+  background: #f7f7f7;
+  font-size: 0.95em;
+  line-height: 1.5;
+
+  & p {
+    margin: 0;
+  }
+
+  &:is(.info, .warn, .alert, .check) {
+    padding-left: 55px;
+  }
+
+  /* アイコンのベース設定 */
+  &::before {
+    position: absolute;
+    left: 12px;
+    top: 8px;
+    font-size: 1.2em;
+    width: 1.5em;
+    text-align: center;
+  }
+
+  /* バリエーション（info, warn, alert, check） */
+  &.info {
+    border-color: #2b7bbb;
+    background: #e5f4ff;
+
+    &::before {
+      content: "ℹ️";
+    }
+  }
+
+  &.warn {
+    border-color: #d99100;
+    background: #fff4de;
+
+    &::before {
+      content: "⚠️";
+    }
+  }
+
+  &.alert {
+    border-color: #cc3d3d;
+    background: #ffecec;
+
+    &::before {
+      content: "⛔";
+    }
+  }
+
+  &.check {
+    border-color: #2c8869;
+    background: #e2ffdc;
+
+    &::before {
+      content: "✅️";
+    }
+  }
+}
+
+/* =========================================
+  ユーティリティクラス
+========================================= */
+
+/* カラー */
+.red {
+  color: #e74856;
+}
+
+.white {
+  color: #fff;
+}
+
+.green {
+  color: #0dbc79;
+}
+
+.cyan {
+  color: #00dfdf;
+}
+
+.orange {
+  color: #ffb454;
+}
+
+.gray {
+  color: #666;
+}
+
+/* フォントフォールバック */
+.cjk_fallback {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 0.9em;
+}
+
+mjx-container svg text {
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+/* スライド全体のレイアウト */
+section.center-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 32px;
+  text-wrap: balance;
+}
+
+/* テキスト配置・装飾 */
+.title-text {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
+.center-text {
+  text-align: center;
+}
+
+.right-text {
+  text-align: right;
+}
+
+.left-text {
+  text-align: left;
+}
+
+/* 脚注 */
+.footnote {
+  font-size: 0.8em;
+  color: #000000;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-top: 0.1em dashed;
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  right: 50px;
+}
+
+/* 画像とキャプションを等幅で横に並べる */
+.gallery {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 1em;
+  margin-block: 0.6em;
+}
+
+.gallery figure {
+  margin: 0;
+  text-align: center;
+
+  & p {
+    margin: 0;
+  }
+}
+
+.gallery figcaption,
+.gallery img:not(.emoji)+span,
+.gallery img:not(.emoji)+br+span {
+  display: block;
+  margin-top: 0.4em;
+  font-size: 0.85em;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="800" viewBox="0 0 450 800">
+  <title>portrait · 450 × 800 (9:16)</title>
+  <rect width="450" height="800" fill="#d2f4e9"/>
+  <g fill="none" stroke="#076450">
+    <path d="M0 0L450 800M450 0L0 800" opacity=".28" stroke-width="2"/>
+    <rect x="1" y="1" width="448" height="798" stroke-width="2" opacity=".55"/>
+    <rect x="24" y="24" width="402" height="752" stroke-dasharray="6 8" opacity=".45"/>
+    <path d="M24 70V24H70 M380 24h46v46 M24 730v46h46 M380 776h46v-46" stroke-width="6"/>
+  </g>
+  <g transform="translate(225 400)" text-anchor="middle" font-family="sans-serif" fill="#076450">
+    <rect x="-184" y="-55.2" width="368" height="110.4" rx="12" fill="#d2f4e9"/>
+    <text y="0" font-size="46" font-weight="bold">450 × 800</text>
+    <text y="36.8" font-size="29">9:16</text>
+  </g>
+</svg>

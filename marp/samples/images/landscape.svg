@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>landscape · 800 × 450 (16:9)</title>
+  <rect width="800" height="450" fill="#dceafe"/>
+  <g fill="none" stroke="#194e93">
+    <path d="M0 0L800 450M800 0L0 450" opacity=".28" stroke-width="2"/>
+    <rect x="1" y="1" width="798" height="448" stroke-width="2" opacity=".55"/>
+    <rect x="24" y="24" width="752" height="402" stroke-dasharray="6 8" opacity=".45"/>
+    <path d="M24 70V24H70 M730 24h46v46 M24 380v46h46 M730 426h46v-46" stroke-width="6"/>
+  </g>
+  <g transform="translate(400 225)" text-anchor="middle" font-family="sans-serif" fill="#194e93">
+    <rect x="-328" y="-98.4" width="656" height="196.8" rx="12" fill="#dceafe"/>
+    <text y="0" font-size="82" font-weight="bold">800 × 450</text>
+    <text y="65.6" font-size="52">16:9</text>
+  </g>
+</svg>

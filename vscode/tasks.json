@@ -67,6 +67,48 @@
                     "SELECTED_TEXT": "${selectedText}"
                 }
             }
+        },
+        {
+            "label": "Marp: Export PDF",
+            "type": "process",
+            "hide": true,
+            "command": "C:\\bin\\marp.exe",
+            "args": [
+                "${file}",
+                "--config",
+                "${userHome}/.config/marp/.marprc.yml",
+                "--theme",
+                "${userHome}/.config/marp/marp-theme.css",
+                "--allow-local-files",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}.pdf"
+            ],
+            "presentation": {
+                "clear": false,
+                "close": false
+            },
+            "runOptions": {
+                "reevaluateOnRerun": false
+            }
+        },
+        {
+            "label": "Marp: Preview",
+            "type": "process",
+            "hide": true,
+            "command": "C:\\bin\\marp.exe",
+            "args": [
+                "${file}",
+                "--config",
+                "${userHome}/.config/marp/.marprc.yml",
+                "--theme",
+                "${userHome}/.config/marp/marp-theme.css",
+                "--allow-local-files",
+                "--preview"
+            ],
+            "runOptions": {
+                "reevaluateOnRerun": false,
+                "instanceLimit": 8
+            }
         }
     ],
     "inputs": [
