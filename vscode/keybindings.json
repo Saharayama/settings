@@ -849,7 +849,7 @@
 		"when": "!notebookEditorFocused && editorLangId == 'markdown'"
 	},
 	{
-		"key": "ctrl+shift+alt+p",
+		"key": "ctrl+p ctrl+p",
 		"command": "workbench.profiles.actions.switchProfile"
 	},
 	{
@@ -1223,7 +1223,7 @@
 		"when": "editorTextFocus && editorHasSelection"
 	},
 	{
-		"key": "ctrl+k ctrl+shift+alt+p",
+		"key": "ctrl+p ctrl+m",
 		"command": "workbench.profiles.actions.manageProfiles"
 	},
 	{
@@ -1267,5 +1267,17 @@
 		"key": "ctrl+q",
 		"command": "workbench.action.focusOtherSideEditor",
 		"when": "editorTextFocus && (sideBySideEditorActive || textCompareEditorActive)"
+	},
+	{
+		"key": "ctrl+f5",
+		"command": "workbench.action.tasks.runTask",
+		"args": "Marp: Export PDF",
+		"when": "editorTextFocus && resourceScheme == file && resourceExtname =~ /\\.md$/i && !inDebugMode"
+	},
+	{
+		"key": "ctrl+alt+f5",
+		"command": "workbench.action.tasks.runTask",
+		"args": "Marp: Preview",
+		"when": "editorTextFocus && resourceScheme == file && resourceExtname =~ /\\.md$/i && !inDebugMode"
 	}
 ]
