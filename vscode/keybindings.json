@@ -1271,13 +1271,19 @@
 	{
 		"key": "ctrl+f5",
 		"command": "workbench.action.tasks.runTask",
-		"args": "Marp: Export PDF",
+		"args": {
+			"task": "Marp: Export PDF",
+			"type": "process"
+		},
 		"when": "editorTextFocus && resourceScheme == file && resourceExtname =~ /\\.md$/i && !inDebugMode"
 	},
 	{
 		"key": "ctrl+alt+f5",
 		"command": "workbench.action.tasks.runTask",
-		"args": "Marp: Preview",
+		"args": {
+			"task": "Marp: Preview",
+			"type": "process"
+		},
 		"when": "editorTextFocus && resourceScheme == file && resourceExtname =~ /\\.md$/i && !inDebugMode"
 	}
 ]
